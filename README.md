@@ -29,31 +29,6 @@ Build outputs:
 
 A service worker requires HTTPS or `localhost`; it cannot run from a regular `file://` URL.
 
-## Publish with GitHub Pages
-
-This repository includes an automated GitHub Pages workflow at `.github/workflows/deploy-pages.yml`.
-
-1. Create a new repository on GitHub named `harf`. Do not initialize it with an extra README, license, or `.gitignore`, because those files are already included.
-2. Upload the **contents** of the extracted `harf` folder to the repository root. Keep the directory structure and hidden files such as `.github` and `.gitignore`.
-3. Commit the upload to the `main` branch.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment → Source**, select **GitHub Actions**.
-6. Open the **Actions** tab. The workflow named **Deploy Harf to GitHub Pages** will run automatically after the push. Wait until it succeeds.
-7. GitHub will show the published website URL in the workflow run or under **Settings → Pages**.
-
-Every subsequent push to `main` runs the tests, rebuilds the PWA, and deploys the updated site. The published PWA can be installed from a supported browser. Open it once while online so its service worker can cache the app; after that, the cached app works offline.
-
-### Uploading folders through the GitHub website
-
-GitHub's browser uploader accepts files and folders dragged into the upload area in supported browsers, but it can be awkward for hidden folders. For a reliable first upload, use **GitHub Desktop**:
-
-1. Install [GitHub Desktop](https://desktop.github.com/) and sign in.
-2. Create the empty `harf` repository on GitHub, then choose **File → Clone repository** in GitHub Desktop.
-3. Copy the extracted project files and folders into the cloned `harf` folder. Copy the contents of the extracted `harf` directory, not the outer ZIP folder.
-4. Return to GitHub Desktop. Enter `Initial commit: publish Harf learning platform` as the summary and select **Commit to main**.
-5. Select **Publish repository** or **Push origin** to upload the files to GitHub.
-
-GitHub Desktop preserves nested folders and hidden files without requiring you to create each folder manually.
 
 ## Repository structure
 
