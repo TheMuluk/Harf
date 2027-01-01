@@ -1,0 +1,15 @@
+{
+  "name": "harf-arabic-learning",
+  "version": "1.1.0",
+  "private": false,
+  "description": "An offline-capable German-language platform for learning Arabic script and introductory vocabulary.",
+  "license": "MIT",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "@fontsource/noto-naskh-arabic": "^5.2.6"
+  },
+  "engines": { "node": ">=18", "python": ">=3.10" }
+}
